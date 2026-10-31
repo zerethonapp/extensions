@@ -37,25 +37,19 @@ Open these from the launcher — no network call, no log on our server.
 Airplane-mode safe.
 
 110 MORE TOOLS — ONE CLICK AWAY
-Open as new tabs on tools.zerethon.com. The launcher searches all 113 by
-name, slug, or keyword. A few examples:
-QR Code Generator · SQL Formatter · UUID Generator · URL Parser · Color Converter · Markdown
-to HTML · CSV to JSON · YAML to JSON · Unix Timestamp Converter · UTM
-Builder · Regex Data Generator · Password Generator · Lorem Ipsum · Text
-Case Converter · Image Compressor · ETH Unit Converter · Wallet Address
-Validator · MD5 Hash Generator · …
+The other tools open in a new tab on tools.zerethon.com. They cover
+formatting and converting data, generating test values, working with text
+and images, and a few web3 helpers. Type a few letters in the launcher to
+search all 113 by name or keyword.
 
 BROWSER-NATIVE SHORTCUTS
 • Right-click selected text → "Zerethon Tools". The first entry opens the
   selection in the best-matching tool, picked by simple rules that run
   locally (no AI, no network): a link, email or phone number → QR Code
   Generator in the right mode; JSON → JSON Formatter; Base64 → decoder;
-  source code → Zerethon IDE with the detected language (PHP, JavaScript,
-  TypeScript, Python, Java, C, C++, Go, Rust, SQL, Bash); other text → QR
-  code. Every tool is also listed by hand: Create QR Code, Open in IDE,
-  Format JSON, Encode/Decode Base64, Generate Hash, Convert case, Parse
-  URL, All Tools. The text is prefilled on tools.zerethon.com or
-  ide.zerethon.com.
+  source code → Zerethon IDE with the language detected; other text → QR
+  code. You can also pick a tool yourself from the same menu. The text is
+  prefilled on tools.zerethon.com or ide.zerethon.com.
 • Type "zt" in the address bar → autocomplete any of 113 tools.
 • Pin the launcher to Chrome's side panel — keep it visible while browsing.
 • Ctrl+Shift+Z (Cmd+Shift+Z on Mac) opens the launcher. Customise the
